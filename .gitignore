@@ -1,0 +1,11 @@
+*.o
+*.obj
+*.exe
+*.out
+*.i
+*.bin
+build/
+lab08/build/
+lab08/devicedb
+lab08/devicedb.exe
+programming-sem1/
